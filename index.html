@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Learning (3 Slides)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-pop: #ff6b6b;
+            --secondary-pop: #4ecdc4;
+            --yellow-pop: #ffe66d;
+            --text-dark: #2f3e46;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+            padding: 50px 0;
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            color: var(--text-dark);
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: var(--white);
+            border-radius: 40px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 60px 80px;
+            border: 8px solid var(--text-dark);
+            box-shadow: 0 15px 0 rgba(0,0,0,0.05);
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-family: 'Fredoka', 'M PLUS Rounded 1c', sans-serif;
+            font-size: 80px;
+            color: var(--primary-pop);
+            text-shadow: 4px 4px 0px var(--yellow-pop);
+            margin-bottom: 20px;
+        }
+
+        .slide-title {
+            font-size: 44px;
+            color: var(--white);
+            background: var(--primary-pop);
+            display: inline-block;
+            padding: 10px 40px;
+            border-radius: 50px;
+            margin-bottom: 40px;
+            border: 4px solid var(--text-dark);
+            box-shadow: 6px 6px 0px var(--text-dark);
+        }
+
+        h3 { font-size: 32px; margin-bottom: 10px; }
+        p { font-size: 24px; font-weight: 700; line-height: 1.4; }
+
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .pop-card {
+            background: var(--yellow-pop);
+            border: 5px solid var(--text-dark);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 8px 8px 0px var(--text-dark);
+        }
+
+        .icon-box {
+            width: 80px;
+            height: 80px;
+            background: var(--white);
+            border: 4px solid var(--text-dark);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            margin-bottom: 15px;
+            color: var(--primary-pop);
+        }
+
+        .floating { animation: float 3s ease-in-out infinite; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @media print {
+            body { padding: 0; background: white; }
+            .slide-container { page-break-after: always; border-radius: 0; box-shadow: none; width: 100vw; height: 100vh; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Concept & Workflow -->
+<div class="slide-container">
+    <div style="text-align: center;">
+        <div style="background: var(--secondary-pop); color: white; display: inline-block; padding: 5px 30px; border-radius: 50px; border: 3px solid var(--text-dark); font-weight: 800; margin-bottom: 20px;">
+            AI × 教育の新常識
+        </div>
+        <h1>撮るだけ！3D授業</h1>
+        <p style="font-size: 28px; margin-bottom: 40px;">Gemini Canvasで教科書を立体教材にアップデート</p>
+    </div>
+    <div class="content-area">
+        <div style="display: flex; gap: 30px; width: 100%;">
+            <div class="pop-card" style="flex: 1; background: #ffadad;">
+                <div class="icon-box"><i class="fa-solid fa-camera"></i></div>
+                <h3>1. 撮影</h3>
+                <p>教科書の図形を<br>パシャリ！</p>
+            </div>
+            <div class="pop-card" style="flex: 1; background: #ffd6a5;">
+                <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3>2. 生成</h3>
+                <p>Geminiに送り<br>「3Dにして」と入力</p>
+            </div>
+            <div class="pop-card" style="flex: 1; background: #caffbf;">
+                <div class="icon-box"><i class="fa-solid fa-share-nodes"></i></div>
+                <h3>3. 共有</h3>
+                <p>ロイロノートの<br>WEBカードでシェア</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 2: Classroom Experience -->
+<div class="slide-container">
+    <h2 class="slide-title">ロイロノートで「触れる」学び</h2>
+    <div class="content-area">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+            <div class="floating">
+                
+                <div class="pop-card" style="margin-top: 20px; background: var(--white); text-align: center;">
+                    <i class="fa-solid fa-magnifying-glass" style="font-size: 40px; color: var(--secondary-pop);"></i>
+                    <p style="margin-top: 10px;">検索マークを<br>押すだけで起動！</p>
+                </div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <div class="pop-card" style="background: var(--secondary-pop); color: white;">
+                    <h3>生徒が主役の観察</h3>
+                    <p>自分のペースでグリグリ回転・拡大！平面では見えない「裏側」を自分の手で発見できます。</p>
+                </div>
+                <div class="pop-card" style="background: var(--white);">
+                    <h3>共有ノートで広がる</h3>
+                    <p>「こう見えた！」「ここが不思議！」をリアルタイムにクラス全体で共有できます。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Future Vision -->
+<div class="slide-container">
+    <h2 class="slide-title">全教科へ広がる可能性</h2>
+    <div class="content-area">
+        <div style="display: flex; flex-direction: column; gap: 30px; width: 100%;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div class="pop-card" style="background: #bdb2ff;">
+                    <h3>歴史・社会</h3>
+                    <p>資料集の出土品を3D化。<br>文様や形を全方位から観察！</p>
+                </div>
+                <div class="pop-card" style="background: #9bf6ff;">
+                    <h3>理科・生物</h3>
+                    <p>細胞や目に見えない粒子。<br>模式図を立体にして構造を理解！</p>
+                </div>
+            </div>
+            <div class="pop-card" style="background: var(--primary-pop); color: white; text-align: center; border-left: 15px solid var(--yellow-pop);">
+                <p style="font-size: 32px;">教科書を「探究の入り口」へ</p>
+                <p style="opacity: 0.9; margin-top: 10px;">まずは得意な「幾何学図形」から、驚きの授業を始めましょう！</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
